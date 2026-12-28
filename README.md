@@ -23,7 +23,7 @@ I build practical AI/ML systems and full-stack web applications—currently focu
 ### 🏆 NxtWave CCBP 4.0 Achievements
 - **147/147** Problems Solved | **Rank #4** | **74-Day** Longest Streak
 - **Certifications:** Programming Foundations with Python • Introduction to Databases (SQL) • Build Your Own Responsive Website • Build Your Own Static Website
-- 🔗 [View Public Progress](https://learning.ccbp.in/progress/public?uid=f76998)
+- 🔗 [View Public Progress](https://learning.ccbp.in/progress/public?uid=f7699831-f933-41b8-a384-7733319586bf)
 
 ---
 
