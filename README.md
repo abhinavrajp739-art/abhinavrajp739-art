@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Abhinav Raj P 👋
 
-<!--
-**abhinavrajp739-art/abhinavrajp739-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final-Year B.Tech Artificial Intelligence Student (Anna University, 2023–2027)** | **NxtWave CCBP 4.0 Fellow**
 
-Here are some ideas to get you started:
+I build practical AI/ML systems and full-stack web applications—currently focused on **Graph Neural Networks (GNNs)** for fraud/anomaly detection and interactive web apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Python, C++, SQL, JavaScript, HTML5, CSS3
+- **Frameworks & Libraries:** React.js, Bootstrap, PyTorch, PyTorch Geometric
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Featured Projects
+- **[flappy-bird-engine](https://github.com/abhinavrajp739-art/flappy-bird-engine)** — Browser-based Flappy Bird game engine built with HTML, CSS, and JavaScript featuring custom physics, collision detection, and score tracking.
+- **[data_text_analyzer_utility](https://github.com/abhinavrajp739-art/data_text_analyzer_utility)** — Python utility for data structures, text processing, and automated statistical analysis.
+- **gnn-aml-fraud-detection** *(In Progress)* — Graph-based fraud and anomaly detection pipeline using PyTorch Geometric.
+
+---
+
+### 🏆 NxtWave CCBP 4.0 Achievements
+- **147/147** Problems Solved | **Rank #4** | **74-Day** Longest Streak
+- **Certifications:** Programming Foundations with Python • Introduction to Databases (SQL) • Build Your Own Responsive Website • Build Your Own Static Website
+- 🔗 [View Public Progress](https://learning.ccbp.in/progress/public?uid=f76998)
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/abhinav-raj-p](https://www.linkedin.com/in/abhinav-raj-p)
+- **Email:** abhinavrajp739@gmail.com
+- **Location:** Kerala / Tamil Nadu, India
+-
